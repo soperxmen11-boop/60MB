@@ -1,0 +1,6 @@
+v4.15: Force mascot logo for corner buddy.
+ - Added assets/icons/mascot-192.png & mascot-512.png
+ - Updated CSS/HTML/JS references from colorinka-icon-*.png to mascot-*.png
+ - Added runtime enforcement to avoid stale CSS caches.
+Changed files:
+- jghg-main/index.html
